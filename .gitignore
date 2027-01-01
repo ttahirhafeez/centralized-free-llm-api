@@ -1,0 +1,7 @@
+.env
+*.env
+vault/*.vault
+__pycache__/
+*.pyc
+ledger.jsonl
+.DS_Store
